@@ -798,7 +798,7 @@ a { color: inherit; }
 .markdown-content li { margin: 4px 0; }
 .markdown-content a { color: var(--text-accent); text-decoration: underline; text-underline-offset: 2px; }
 .markdown-content blockquote { border-left: 3px solid var(--accent); padding: 8px 16px; background: var(--glass); border-radius: 0 var(--r-sm) var(--r-sm) 0; margin: 10px 0; color: var(--text-secondary); }
-.markdown-content code { font-family: 'JetBrains Mono',monospace; font-size: 12px; background: rgba(124,58,237,.12); border: 1px solid rgba(124,58,237,.22); padding: 2px 6px; border-radius: 4px; color: #c084fc; }
+.markdown-content code { font-family: 'JetBrains Mono',monospace; font-size: 12px; background: var(--accent-subtle); border: 1px solid rgba(124,58,237,.22); padding: 2px 6px; border-radius: 4px; color: var(--text-accent); }
 .markdown-content pre { margin: 12px 0; border-radius: var(--r-md); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
 .code-block-header { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; background: rgba(0,0,0,.5); border-bottom: 1px solid var(--border); }
 .code-lang { font-size: 10px; font-weight: 700; color: var(--text-accent); text-transform: uppercase; letter-spacing: .6px; }
@@ -839,7 +839,7 @@ a { color: inherit; }
 .chat-input-area {
   flex-shrink: 0;
   padding: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid var(--border);
   background: transparent;
   backdrop-filter: none;
 }
