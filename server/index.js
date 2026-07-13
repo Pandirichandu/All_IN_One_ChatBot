@@ -135,7 +135,7 @@ app.get('/api/health', (req, res) => {
   });
 });
 
-if (process.env.VERCEL !== '1') {
+if (!process.env.VERCEL) {
   app.listen(PORT, () => {
     console.log(`🚀 Secure API Proxy Server running at http://localhost:${PORT}`);
   });
