@@ -59,6 +59,7 @@
   --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 20px; --r-2xl: 28px; --r-full: 9999px;
   --t-fast: .15s ease; --t-base: .25s ease; --t-slow: .4s cubic-bezier(.4,0,.2,1);
   --fs-sm: 13px; --fs-md: 14px; --fs-lg: 16px;
+  --bg-panel: rgba(13, 13, 31, 0.45);
 }
 
 /* ── Light Theme ─────────────────────────────────────────────────── */
@@ -80,6 +81,7 @@
   --shadow-sm:    0 1px 4px rgba(124,58,237,.08);
   --shadow-md:    0 4px 20px rgba(124,58,237,.12);
   --shadow-lg:    0 8px 40px rgba(124,58,237,.16);
+  --bg-panel:     rgba(255, 255, 255, 0.65);
 }
 
 /* ── Nord Theme ──────────────────────────────────────────────────── */
@@ -93,6 +95,8 @@
   --text-accent:  #8fbcbb;
   --grad-primary: linear-gradient(135deg,#81a1c1 0%,#5e81ac 100%);
   --grad-user:    linear-gradient(135deg,#81a1c1 0%,#5e81ac 100%);
+  --bg-panel:     rgba(30, 36, 51, 0.6);
+  --border:       rgba(129, 161, 193, 0.15);
 }
 
 /* ── Dracula Theme ────────────────────────────────────────────────── */
@@ -106,6 +110,8 @@
   --text-accent:  #bd93f9;
   --grad-primary: linear-gradient(135deg,#bd93f9 0%,#ff79c6 100%);
   --grad-user:    linear-gradient(135deg,#bd93f9 0%,#ff79c6 100%);
+  --bg-panel:     rgba(30, 31, 48, 0.6);
+  --border:       rgba(189, 147, 249, 0.15);
 }
 
 /* ── Reset & Base ─────────────────────────────────────────────────── */
@@ -115,11 +121,11 @@ html { font-size: 16px; scroll-behavior: smooth; }
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  background: #030308;
+  background: var(--bg-primary);
   background-image: 
-    linear-gradient(to right, rgba(124, 58, 237, 0.015) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(124, 58, 237, 0.015) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 45px 45px;
   color: var(--text-primary);
   line-height: 1.6;
   overflow: hidden;
@@ -230,8 +236,8 @@ a { color: inherit; }
   width: var(--sidebar-w);
   min-width: var(--sidebar-w);
   height: 100%;
-  background: rgba(13, 13, 31, 0.4);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
   border-radius: var(--r-xl);
   display: flex;
   flex-direction: column;
@@ -374,8 +380,8 @@ a { color: inherit; }
   flex: 1;
   display: flex; flex-direction: column;
   min-width: 0; height: 100%; overflow: hidden;
-  background: rgba(13, 13, 31, 0.3);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
   border-radius: var(--r-xl);
   backdrop-filter: blur(25px);
   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.35);
@@ -389,7 +395,7 @@ a { color: inherit; }
   height: var(--header-h);
   display: flex; align-items: center; gap: 10px;
   padding: 0 20px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid var(--border);
   background: transparent;
   backdrop-filter: none;
   flex-shrink: 0;
